@@ -292,7 +292,7 @@ final class AccessibilityService {
     private func isActionableRole(_ role: String) -> Bool {
         let roles: Set<String> = [
             kAXButtonRole as String,
-            kAXLinkRole as String,
+            "AXLink" as String,
             kAXMenuItemRole as String,
             kAXCheckBoxRole as String,
             kAXRadioButtonRole as String,
